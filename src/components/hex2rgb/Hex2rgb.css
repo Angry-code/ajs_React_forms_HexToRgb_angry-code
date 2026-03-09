@@ -1,0 +1,31 @@
+.color-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    width: 100vh;
+}
+
+.hex-container {
+    height: 50px;
+    width: 200px;
+    border-style: solid;
+    text-align: center;
+    font-size: inherit;
+    border-color: #646cff;
+    margin-bottom: 4px;
+}
+
+.rgb-container {
+    height: 50px;
+    width: 200px;
+    font-size: inherit;
+    border-style: solid;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(24, 19, 112);
+    color: #fbfbfc;
+    border-color: #2e2e30;
+}
